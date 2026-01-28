@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 420 120" width="420" height="120">
+  <!-- Icon -->
+  <rect x="10" y="20" rx="14" ry="14" width="80" height="80" fill="#0F766E"></rect>
+
+  <!-- Bank columns -->
+  <rect x="30" y="45" width="8" height="35" fill="#FFFFFF"></rect>
+  <rect x="46" y="40" width="8" height="40" fill="#FFFFFF"></rect>
+  <rect x="62" y="45" width="8" height="35" fill="#FFFFFF"></rect>
+
+  <!-- Roof -->
+  <polygon points="25,45 50,30 75,45" fill="#FFFFFF"></polygon>
+
+  <!-- Text -->
+  <text x="110" y="78" font-family="Inter, Arial, sans-serif" font-size="42" font-weight="700" fill="#0F766E" letter-spacing="1">
+    HAPPY BANK
+  </text>
+</svg>
